@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">GoldPulse</string>
+    <string name="widget_name">GoldPulse Live Rates</string>
+    <string name="widget_description">Live 24K &amp; 22K gold prices for 10g &amp; 8g in India (INR) and USA (USD).</string>
+    <string name="nav_home">Live</string>
+    <string name="nav_compare">Compare</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="market_india">India (INR)</string>
+    <string name="market_usa">USA (USD)</string>
+    <string name="market_both">Both</string>
+    <string name="live_status_badge">LIVE</string>
+    <string name="cached_status_badge">CACHED</string>
+    <string name="refresh_content_desc">Refresh live gold prices</string>
+    <string name="toggle_theme_content_desc">Switch light or dark theme</string>
+    <string name="pin_widget_content_desc">Add GoldPulse widget to home screen</string>
+    <string name="hero_bg_content_desc">Gold bullion decorative header background</string>
+    <string name="india_retail_toggle">India Retail (+6% Duty &amp; 3% GST)</string>
+    <string name="spot_rate_label">International Spot</string>
+    <string name="error_network_title">Unable to reach live markets</string>
+    <string name="error_network_retry">Retry Now</string>
+    <string name="widget_pin_success">Widget request sent to your home screen</string>
+    <string name="widget_pin_unsupported">Long-press your home screen and select Widgets → GoldPulse</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "GoldPulse",
+  "description": "Live gold price tracker for India and USA with 22K and 24K rates for 10g and 8g, interactive historical charts, comparison tools, calculator, and a home screen widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
